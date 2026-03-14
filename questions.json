@@ -1,0 +1,87 @@
+{
+  "heading": "G9AU_Human Brain And Its Structure",
+  "topics": [
+    {
+      "heading": "Human Brain And Its Structure",
+      "questions": [
+        {
+          "questionNo": 1,
+          "type": "short",
+          "question": "Write a note on reflex action. (2-3 marks)",
+          "text_area": "",
+          "answer": ["<ul><li>A reflex action is a rapid, automatic, involuntary response to a stimulus designed to protect the body from harmful situations without conscious thought.</li><li>The spinal cord, rather than the brain, primarily controls these actions, which occur in a split second.</li><li>Examples: Touching a hot object, blinking, knee-jerk reflex, pupils shrinking in bright light. </li></ul>"]
+        },
+        {
+          "questionNo": 2,
+          "type": "short",
+          "question": "What is the cerebrum? (2-3 marks)",
+          "text_area": "",
+          "answer": ["<ul><li>The cerebrum is the largest, uppermost part of the brain. </li><li>It acts as the center for high-level functions, including conscious thought, memory, reasoning, sensory processing, and voluntary muscle movement. </li><li>The cerebrum works in conjunction with the brainstem and cerebellum to manage all bodily functions</li></ul>"]
+        },
+        {
+          "questionNo": 3,
+          "type": "short",
+          "question": "What is the hypothalamus? (2-3 marks)",
+          "text_area": "",
+          "answer": ["It acts as the main link between the nervous system and the endocrine system to maintain balance and stability."]
+        },
+        {
+          "questionNo": 4,
+          "type": "short",
+          "question": "What is the thalamus?  (2-3 marks)",
+          "text_area": "",
+          "answer": ["It is located in the middle of the brain above the brainstem. It handles all sensory information except smell because it travels directly to the brain, enabling a fast response."]
+        },
+        {
+          "questionNo": 5,
+          "type": "short",
+          "question": "What are the main components of the forebrain? (2-3 marks)",
+          "text_area": "",
+          "answer": ["The forebrain consists of three main parts: The cerebrum, thalamus, and hypothalamus."]
+        },
+        {
+          "questionNo": 6,
+          "type": "short",
+          "question": "What happens in the depolarization stage in the transmission of nerve impulses? (2-3 marks)",
+          "text_area": "",
+          "answer": ["A stimulus arrives, causing the inside of the neuron to briefly become positive as sodium (Na+) rushes in. This spike of electricity travels down the axon."]
+        },
+        {
+          "questionNo": 7,
+          "type": "short",
+          "question": "What are the main regions of the brain? (2-3 marks)",
+          "text_area": "",
+          "answer": ["The brain is divided into three main structural regions. They are the forebrain, the midbrain, and the hindbrain."]
+        },
+        {
+          "questionNo": 8,
+          "type": "short",
+          "question": "What is the brain?  (2-3 marks)",
+          "text_area": "",
+          "answer": ["The brain is the most complex part and the body's central command center. It consists of billions of neurons that process sensory information, regulate involuntary actions like breathing, and enable high-level thinking."]
+        },
+        {
+          "questionNo": 9,
+          "type": "short",
+          "question": "Write down the pathway of reflex action. (2-3 marks)",
+          "text_area": "",
+          "answer": ["Pathway of Reflex action<br>1. Stimulus - Hot object.<br>2. Receptor - Detect the stimulus.<br>3 . Sensory Neuron -Send signal to relay neuron.<br>4 . Relay Neuron - Located in the spinal cord, processes the signal.<br>5. Motor Neuron - Carries a signal from a relay neuron to an effector organ.<br>6. Effector - A muscle receives the signal and produce response<br>7. Response - The final action (pulling hand away)."]
+        },
+        {
+          "questionNo": 10,
+          "type": "long",
+          "question": "Functions of the four main lobes in the cerebrum. (4-5 marks)",
+          "text_area": "",
+          "answer": ["<ul><li><b>Frontal Lobe:</b> Reasoning, planning, movement, language production, and emotional regulation</li><li><b>Parietal Lobe:</b> Sensory integration, spatial awareness, attention, and mathematical processing.</li><li><b>Temporal Lobe:</b> Auditory processing, memory, emotion processing, and language comprehension.</li><li><b>Occipital Lobe:</b> Visual processing. color recognition, motion perception, and reading</li></ul>"]
+        },
+        {
+          "questionNo": 11,
+          "type": "long",
+          "question": "Explain the role of the forebrain in regulating body functions. (4-5 marks)",
+          "text_area": "",
+          "answer": ["<b>FOREBRAIN (PROSENCEPHALON):</b><br>It is the embryological precursor that forms the uppermost, largest, and most visible region responsible for cognitive, sensory, and motor functions.<br>The forebrain consists of the cerebrum, thalamus, and hypothalamus.<br><b>Cerebrum</b><br>The cerebrum is the largest, uppermost part of the brain. The cerebrum works in conjunction with the brainstem and cerebellum to manage all bodily functions. <br>Frontal Lobe: Reasoning, planning, movement, language production, and emotional regulation<br>Parietal Lobe: Sensory integration, spatial awareness, attention, and mathematical processing.<br>Temporal Lobe: Auditory processing, memory, emotion processing, and language comprehension.<br>Occipital Lobe: Visual processing. color recognition, motion perception, and reading<br><b>Hypothalamus:</b><br>It serves as the main link between the nervous and endocrine systems, maintaining balance and stability.<br>It regulates homeostasis, including body temperature, hunger, thirst, and the endocrine system.<br>Thalmus:<br>It is located in the middle of the brain above the brainstem. It handles all sensory information except smell because it travels directly to the brain, enabling a fast response."]
+        }
+      ]
+    }
+  ]
+}
